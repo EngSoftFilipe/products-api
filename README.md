@@ -1,5 +1,7 @@
 # Products API
 
+> Projeto desenvolvido durante o curso de Spring Boot, como meu primeiro contato com o framework.
+
 Projeto de estudo para **aprofundar meu aprendizado em Spring Boot**, construindo uma API REST de produtos do zero.
 
 Aqui coloco em prática os fundamentos do ecossistema Spring: arquitetura em camadas, persistência com JPA, injeção de dependência, configuração da aplicação e testes automatizados.
